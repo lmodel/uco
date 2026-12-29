@@ -23,8 +23,10 @@ sources:
     title: the uco-* repositories the schema replaces
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T03:10:24Z"
+  at: "2026-12-29T13:47:08Z"
 status: draft
+dependsOn:
+  - https://w3id.org/lmodel/uco/knowledge/workflows/knowledge-website
 ---
 
 # Documentation site

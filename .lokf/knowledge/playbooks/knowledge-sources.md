@@ -105,7 +105,7 @@ exclusions:
     reason: The sidecar's git settings.
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T21:00:41Z"
+  at: "2026-12-29T13:47:08Z"
 status: draft
 ---
 
@@ -122,10 +122,10 @@ Each refresh run after the first re-verifies these sources instead of discoverin
 | `scripts/check_upstream_release.py`, `.github/scripts/` | `tools/check-upstream-release`, `playbooks/update-upstream-pins`, `workflows/upstream-watch` | re-read the pins, the docstring and the left-out pattern |
 | `scripts/uco_examples.py`, `tests/` | `tools/uco-examples`, `datasets/test-data` | rerun the script with `--check`; re-count `valid/` and `invalid/`; re-read `UNSTATED` in `tests/test_data.py` |
 | `README.md`, `docs/about.md`, `docs/index.md`, `.linkmllint.yaml`, `CHANGELOG.md` | `explanations/scope-and-influences`, `explanations/data-form`, `playbooks/validate-data` | re-read each section and the lint comment |
-| `justfile`, `.linkml/generators.yaml`, `project/`, `src/uco/datamodel/`, `docs/schema/`, `.pre-commit-config.yaml` | `datasets/generated-artefacts`, `playbooks/regenerate-and-test` | re-read the recipes and the generators' settings; re-list `project/*/` |
+| `justfile`, `.linkml/generators.yaml`, `project/`, `src/uco/datamodel/`, `docs/schema/`, `.pre-commit-config.yaml`, `project.justfile` | `datasets/generated-artefacts`, `playbooks/regenerate-and-test` | re-read the recipes and the generators' settings; re-list `project/*/` |
 | `CONTRIBUTING.md` | `playbooks/regenerate-and-test` | confirm the setup and the checklist |
 | `.releaserc.json`, `.release/`, `CHANGELOG.md` | `playbooks/release`, `workflows/semantic-release` | re-read the release rules and the baseline paragraph |
-| the nine files in `.github/workflows/` | the nine `workflows/` concepts | re-read each file's `on` keys, its jobs' permissions and environments, and the variables and secrets it reads |
+| the eleven files in `.github/workflows/` | the eleven `workflows/` concepts | re-read each file's `on` keys, its jobs' permissions and environments, and the variables and secrets it reads |
 | `website/` | `services/documentation-site` | re-read `site.toml` and `website/README.md` |
 | `NOTICE`, `LICENSE`, the License section of `README.md` | `policies/license-and-attribution` | re-read each third-party entry |
 | `SECURITY.md`, `.github/dependabot.yml` | `policies/security-policy` | re-read the table of surfaces and the settings not yet in force |

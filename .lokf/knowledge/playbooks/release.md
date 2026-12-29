@@ -17,8 +17,10 @@ sources:
     title: the baseline paragraph
 generated:
   by: process:ktl-librarian
-  at: "2026-10-31T02:14:11Z"
+  at: "2026-12-29T13:47:08Z"
 status: draft
+dependsOn:
+  - https://w3id.org/lmodel/uco/knowledge/workflows/semantic-release
 ---
 
 # Cut a release
