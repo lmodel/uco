@@ -1,0 +1,30 @@
+id: 52531574068-1
+workflow: knowledge-librarian
+trigger: schedule
+started_at: '2026-12-29T13:33:11Z'
+ended_at: '2026-12-29T13:48:30Z'
+commit: c0b166c5b0d39c7661af276e81fcfb6d4d86ef52
+work_list: sha256:d75bf0a9682a25c229237175e8015255a99424ee7edd1efbdc5e81be0b3b1fb1
+patch_file: sha256:e4525f80a6d0c5c615ca2fc3ae1d9b4f948bf4e82362cb2b089a811c3f36c0bb
+agents:
+- role: skill
+  name: ktl-librarian
+  version: 0.80.0
+- role: harness
+  name: npx -y @anthropic-ai/claude-code@2.1.281 --permission-mode dontAsk --allowedTools
+    Read,Edit(/.lokf/patch.yaml),Bash(git:*),Bash(uv:*),Bash(uvx:*),Bash(just:*),Bash(bash:*)
+agent_exit: 0
+checks:
+- name: write-scope
+  result: success
+- name: pen
+  result: success
+- name: lokf-validate
+  result: success
+- name: conventions
+  result: success
+- name: provenance
+  result: success
+outcome: changed
+pull_request: 42
+url: https://github.com/lmodel/uco/actions/runs/52531574068/attempts/1
