@@ -11,8 +11,10 @@ sources:
     title: the header comment, the on key and the jobs
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T21:00:41Z"
+  at: "2026-12-29T13:47:08Z"
 status: draft
+references:
+  - https://w3id.org/lmodel/uco/knowledge/workflows/knowledge-release
 ---
 
 # Semantic release (semantic-release.yml)

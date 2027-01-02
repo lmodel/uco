@@ -17,8 +17,13 @@ sources:
     title: License
 generated:
   by: process:ktl-librarian
-  at: "2026-10-31T23:09:51Z"
+  at: "2026-12-29T13:47:08Z"
 status: draft
+about:
+  - https://w3id.org/lmodel/uco/knowledge/datasets/uco-copy
+  - https://w3id.org/lmodel/uco/knowledge/references/unified-cyber-ontology
+  - https://w3id.org/lmodel/uco/knowledge/datasets/collections-module
+  - https://w3id.org/lmodel/uco/knowledge/references/collections-ontology
 ---
 
 # License and attribution

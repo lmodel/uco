@@ -1,5 +1,23 @@
 # Change Log
 
+## 2026-12-29
+
+* **Added**: CodeQL (codeql.yml), from `.github/workflows/codeql.yml`. The knowledge sources map counted nine workflow files; `.github/workflows/` now holds eleven, and this is one of the two it left uncounted.
+* **Added**: Scorecard (scorecard.yml), from `.github/workflows/scorecard.yml`. The other of the two workflow files the knowledge sources map's old count of nine left out.
+* **Changed**: Generated artefacts now names `project/rdf/` and `project/linkml/`, from `just gen-rdf` and `just gen-merged-schema`; `project.justfile` added them (CHANGELOG [0.4.0], 2026-11-07), and `gen-project` still does not write them.
+* **Changed**: the source map now counts eleven files in `.github/workflows/` and eleven `workflows/` concepts, `codeql.yml` and `scorecard.yml` among them, and lists `project.justfile` among generated artefacts' sources.
+* **Changed**: Knowledge Registrar's schedule is 06:17 UTC, not 06:00, and its pull-request trigger also watches its own workflow file.
+* **Changed**: Knowledge Release also packs an evidence table when the sidecar's report script supports it, and packs the Copilot skills only once `KNOWLEDGE_M365_ENABLED` is true, which the body did not say.
+* **Changed**: the uco-copy job's permissions now include `actions: read`, beside `contents: read` and `issues: write`.
+* **Changed**: README.md no longer has an Influences section or any mention of lmodel/spdx or lmodel/slsa as influences, so that claim is dropped; nothing in the repository now states what replaced it.
+* **Rewrite**: Knowledge Librarian's schedule is daily at 05:17 UTC gated to one weekday, not weekly at 05:00; the skill is pinned by `.lokf/pyproject.toml`, not a `TRUST_LADDER_SKILLS_REF` variable; and the workflow has six jobs, `earlier`, `refresh`, `apply`, `publish`, `record` and `keep`, not three.
+* **Rewrite**: SECURITY.md's table of surfaces now names eight rows, including `scorecard.yml`/`codeql.yml` and `knowledge-librarian.yaml`, which the body left out, and now says `knowledge-release.yaml` attaches two assets, not three: it names no Microsoft 365 Copilot skill zip. Dependabot now has five entries, three `uv` ecosystems and one `npm` one, not two of each. The body now cites each named workflow as a typed relation.
+* **Changed**: Cut a release now names `semantic-release.yml` as a typed relation; its own body already said that workflow carries out the playbook's last step.
+* **Changed**: Update the upstream pins now names Upstream watch as a typed relation; its own body already said to read the issue that workflow opened.
+* **Changed**: Documentation site now names Knowledge website as a typed relation; its own body already said that workflow builds and publishes it.
+* **Changed**: Semantic release now names Knowledge Release as a typed relation; its own body already said the release job dispatches it.
+* **Changed**: License and attribution now names the UCO and lmodel/collections concepts as typed relations; its own body already gave each one's licence position.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
